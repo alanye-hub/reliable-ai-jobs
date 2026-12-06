@@ -42,7 +42,7 @@ sequenceDiagram
     participant UP as Upstream pool
     C->>API: POST /jobs (Idempotency-Key)
     API->>DB: replay check (read-only)
-    API->>API: acquire synthesis slot (busy → 429, nothing charged)
+    API->>API: acquire synthesis slot (busy: 429, nothing charged)
     API->>DB: BEGIN IMMEDIATE: re-check key, deduct credits, insert job + ledger row, COMMIT
     API->>UP: segment text (LLM) + synthesize (TTS), no transaction open
     alt success
