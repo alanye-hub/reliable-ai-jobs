@@ -1,5 +1,7 @@
 # reliable-ai-jobs
 
+English | [简体中文](README.zh-CN.md)
+
 [![CI](https://github.com/alanye-hub/reliable-ai-jobs/actions/workflows/ci.yml/badge.svg)](https://github.com/alanye-hub/reliable-ai-jobs/actions/workflows/ci.yml)
 
 A FastAPI reference service for running slow, billable AI jobs **without double charging**, **without slow calls freezing the API**, and **without letting an LLM change the user's text**.
